@@ -14,7 +14,6 @@
 | [데이터 분석 및 군집화](projects/06-data-clustering.md) | pandas, scikit-learn, SciPy, Matplotlib | 과거 실습 기록, 원본 확인 필요 |
 | [자연어 처리 및 챗봇](projects/07-nlp-chatbot.md) | Python, NLTK, Rasa | 기술 활용 기록 및 포트폴리오 |
 | [졸업전시 연계 웹페이지](projects/10-exhibition-web.md) | Noto Serif KR | 공개 원본 저장소 |
-| [영상 전사 도구](projects/11-video-transcription.md) | Python, faster-whisper, PyAV | 개발 및 설치 기록, 정상 실행 미확인 |
 
 ## 기존 공개 저장소
 
