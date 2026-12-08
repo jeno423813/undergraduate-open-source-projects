@@ -2,6 +2,23 @@
 
 중앙대학교 예술공학부 재학 중 수행한 소프트웨어 개발, 컴퓨터비전, 인공지능, 데이터 분석 및 인터랙티브 미디어 프로젝트를 정리한 기록이다.
 
+## 과제 원본으로 확인한 오픈소스 활용
+
+### 손동작 인식 게임 · 오픈소스 프로그래밍 팀 과제
+
+웹캠으로 손동작을 인식해 ‘곰다리 새다리’와 ‘엄지·새끼손가락 바꾸기’를 진행하는 게임을 팀으로 제작했다. 최종 제출 설명서와 코드에서 MediaPipe 손 랜드마크, OpenCV, NumPy를 확인했다. MediaPipe로 검출한 손가락 마디 좌표를 사용해 손동작을 판별하고, 정해진 동작에 맞으면 게임을 진행하도록 구현했다.
+
+- 사용 도구 · [MediaPipe](https://github.com/google-ai-edge/mediapipe), [OpenCV](https://github.com/opencv/opencv), [NumPy](https://github.com/numpy/numpy)
+- 확인 자료 · 오픈소스 프로그래밍 팀 과제 제출 설명서, `data_get.py`, 손동작 처리 코드
+
+### 캐릭터 동작 재현 · 인공지능과 머신러닝 기말 과제
+
+2025학년도 2학기 기말 보고서에 MediaPipe BlazePose를 기본 모델로 사용한 기록이 있다. 웹캠으로 추정한 관절 좌표를 캐릭터 동작에 적용하는 과정에서 발 높이와 캐릭터 관절 구조 차이로 발생하는 왜곡을 검토했다.
+
+### ASTRONOMY MAGAZINE · 웹 팀 과제
+
+천문 콘텐츠를 소개하는 웹페이지를 팀으로 제작했다. 제출용 HTML의 제작자 표기에서 [HTML5 UP의 Editorial](https://html5up.net/editorial) 템플릿 사용을 확인했고, 포함된 스크립트 파일에서 [jQuery](https://github.com/jquery/jquery) 3.6.0을 확인했다.
+
 ## 프로젝트 목록
 
 | 프로젝트 | 주요 기술 | 기록 범위 |
